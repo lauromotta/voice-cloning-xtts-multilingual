@@ -1,0 +1,48 @@
+# Sistema de Clonagem de Voz - Dependências
+# Python 3.10+
+
+# Core - TTS e Deep Learning
+TTS>=0.22.0
+torch>=2.0.0
+torchaudio>=2.0.0
+
+# Processamento de Áudio
+pydub>=0.25.1
+librosa>=0.10.0
+soundfile>=0.12.1
+numpy>=1.24.0
+
+# Google Gemini API
+google-generativeai>=0.3.0
+
+# Detecção de Idioma
+langdetect>=1.0.9
+
+# Suporte para Japonês
+cutlet>=0.5.0
+fugashi>=1.5.0
+unidic-lite>=1.0.8
+
+# Utilitários
+pathlib2>=2.3.0
+python-dotenv>=1.0.0
+
+# Interface Web
+gradio>=6.0.0
+
+# Opcional - para desenvolvimento
+# pytest>=7.0.0
+# black>=23.0.0
+# flake8>=6.0.0
+
+# Notas de instalação:
+# 1. FFmpeg deve estar instalado no sistema
+#    Windows: https://ffmpeg.org/download.html
+#    Linux: sudo apt install ffmpeg
+#    Mac: brew install ffmpeg
+#
+# 2. Para GPU (CUDA):
+#    pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+#
+# 3. Configurar variável de ambiente para Gemini:
+#    export GEMINI_API_KEY=sua_chave_aqui
